@@ -1,0 +1,35 @@
+// 按钮基础样式
+.bear-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  white-space: nowrap;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0 16px;
+}
+
+// 按钮类型样式
+.bear-button-red {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.bear-button-blue {
+  background-color: #1890ff;
+  color: white;
+}
+
+// 按钮尺寸样式
+.bear-button-small {
+  height: 24px;
+  font-size: 12px;
+}
+
+.bear-button-large {
+  height: 40px;
+  font-size: 16px;
+}

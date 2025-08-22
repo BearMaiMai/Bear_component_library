@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "jsx": "react",  // 关键配置：允许 JSX 语法
+    "module": "ESNext",
+    "target": "ES6",
+    "sourceMap": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,  // 启用TypeScript编译器生成类型声明文件
+    "declarationDir": "lib", // 类型声明文件输出目录
+    "outDir": "lib"
+  },
+  "include": ["src/**/*"]  // 包含所有源码
+}

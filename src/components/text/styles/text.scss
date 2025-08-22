@@ -1,0 +1,18 @@
+// 文本基础样式
+.bear-text {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+// 文本尺寸样式
+.bear-text-small {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bear-text-large {
+  font-size: 20px;
+  line-height: 1.5;
+}
