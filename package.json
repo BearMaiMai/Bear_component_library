@@ -1,8 +1,8 @@
 {
   "name": "bear-component-library",
   "version": "1.0.0",
-  "main": "lib/ed2ngy.cjs.js",
-  "module": "lib/ed2ngy.esm.js",
+  "main": "lib/ggi5nm.cjs.js",
+  "module": "lib/ggi5nm.esm.js",
   "types": "lib/index.d.ts",
   "keywords": [
     "react",
@@ -45,14 +45,13 @@
   "files": [
     "lib"
   ],
-  "dependencies": {
-  },
+  "dependencies": {},
   "repository": {
     "type": "git",
-    "url": "https://github.com/[您的GitHub用户名]/bear-component-library"
+    "url": "https://github.com/BearMaiMai/bear-component-library"
   },
   "bugs": {
-    "url": "https://github.com/[您的GitHub用户名]/bear-component-library/issues"
+    "url": "https://github.com/BearMaiMai/bear-component-library/issues"
   },
-  "homepage": "https://github.com/[您的GitHub用户名]/bear-component-library#readme"
+  "homepage": "https://github.com/BearMaiMai/bear-component-library#readme"
 }

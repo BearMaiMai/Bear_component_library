@@ -1,4 +1,5 @@
-@import '../../../styles/variables';
+@use 'sass:color';
+@use '../../../styles/variables' as vars;
 
 // 按钮基础样式
 .bear-button {
@@ -10,45 +11,45 @@
   text-align: center;
   border: none;
   cursor: pointer;
-  border-radius: $border-radius-base;
-  padding: 0 $spacing-md;
-  transition: all $transition-duration $transition-timing-function;
-  font-family: $font-family;
+  border-radius: vars.$border-radius-base;
+  padding: 0 vars.$spacing-md;
+  transition: all vars.$transition-duration vars.$transition-timing-function;
+  font-family: vars.$font-family;
 }
 
 // 按钮类型样式
 .bear-button-red {
-  background-color: $danger-color;
-  color: $text-color-light;
+  background-color: vars.$danger-color;
+  color: vars.$text-color-light;
   
   &:hover {
-    background-color: darken($danger-color, 10%);
+    background-color: color.adjust(vars.$danger-color, $lightness: -10%);
   }
 }
 
 .bear-button-blue {
-  background-color: $primary-color;
-  color: $text-color-light;
+  background-color: vars.$primary-color;
+  color: vars.$text-color-light;
   
   &:hover {
-    background-color: darken($primary-color, 10%);
+    background-color: color.adjust(vars.$primary-color, $lightness: -10%);
   }
 }
 
 // 按钮尺寸样式
 .bear-button-small {
   height: 24px;
-  font-size: $font-size-sm;
+  font-size: vars.$font-size-sm;
 }
 
 .bear-button-large {
   height: 40px;
-  font-size: $font-size-lg;
+  font-size: vars.$font-size-lg;
 }
 
 // 禁用状态
 .bear-button:disabled {
-  background-color: $disabled-color;
-  color: rgba($text-color, 0.5);
+  background-color: vars.$disabled-color;
+  color: rgba(vars.$text-color, 0.5);
   cursor: not-allowed;
 }

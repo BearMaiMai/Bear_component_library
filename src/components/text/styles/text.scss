@@ -1,22 +1,22 @@
-@import '../../../styles/variables';
+@use '../../../styles/variables' as vars;
 
 // 文本基础样式
 .bear-text {
   display: inline-block;
   margin: 0;
   padding: 0;
-  color: $text-color;
-  font-family: $font-family;
-  transition: color $transition-duration $transition-timing-function;
+  color: vars.$text-color;
+  font-family: vars.$font-family;
+  transition: color vars.$transition-duration vars.$transition-timing-function;
 }
 
 // 文本尺寸样式
 .bear-text-small {
-  font-size: $font-size-sm;
+  font-size: vars.$font-size-sm;
   line-height: 1.5;
 }
 
 .bear-text-large {
-  font-size: $font-size-xl;
+  font-size: vars.$font-size-xl;
   line-height: 1.5;
 }
