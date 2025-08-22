@@ -46,7 +46,6 @@
     "lib"
   ],
   "dependencies": {
-    "ahooks": "^3.9.0"
   },
   "repository": {
     "type": "git",

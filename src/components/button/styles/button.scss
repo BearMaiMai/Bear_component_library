@@ -1,3 +1,5 @@
+@import '../../../styles/variables';
+
 // 按钮基础样式
 .bear-button {
   display: inline-flex;
@@ -8,28 +10,45 @@
   text-align: center;
   border: none;
   cursor: pointer;
-  border-radius: 4px;
-  padding: 0 16px;
+  border-radius: $border-radius-base;
+  padding: 0 $spacing-md;
+  transition: all $transition-duration $transition-timing-function;
+  font-family: $font-family;
 }
 
 // 按钮类型样式
 .bear-button-red {
-  background-color: #ff4d4f;
-  color: white;
+  background-color: $danger-color;
+  color: $text-color-light;
+  
+  &:hover {
+    background-color: darken($danger-color, 10%);
+  }
 }
 
 .bear-button-blue {
-  background-color: #1890ff;
-  color: white;
+  background-color: $primary-color;
+  color: $text-color-light;
+  
+  &:hover {
+    background-color: darken($primary-color, 10%);
+  }
 }
 
 // 按钮尺寸样式
 .bear-button-small {
   height: 24px;
-  font-size: 12px;
+  font-size: $font-size-sm;
 }
 
 .bear-button-large {
   height: 40px;
-  font-size: 16px;
+  font-size: $font-size-lg;
+}
+
+// 禁用状态
+.bear-button:disabled {
+  background-color: $disabled-color;
+  color: rgba($text-color, 0.5);
+  cursor: not-allowed;
 }

@@ -1,4 +1,4 @@
-import React, { ReactNode, HTMLAttributes } from "react";
+import { ReactNode, HTMLAttributes } from "react";
 
 // 文本大小类型
 export type TextSize = 'small' | 'large';
